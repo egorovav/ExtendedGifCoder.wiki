@@ -3,7 +3,7 @@
 This project provides extended capabilities for creating the GIF files.
 Such as seting frame delay, frame оffset, frame transparency color.
 
-For example, such simple code appends to GIF file some clow mo effect.
+For example, such simple code appends to GIF file some slow mo effect.
 	
                         var _gifFileName = "truck_crush.gif";
 			var _gifCoder = new GifBitmapCoder();
